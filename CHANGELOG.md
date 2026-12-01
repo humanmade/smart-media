@@ -1,6 +1,10 @@
 Changelog
 =========
 
+## v0.5.15
+
+- Bug: Prevent a PHP warning when the cropper's `id` request parameter is missing. #240
+
 ## v0.5.14
 
 - Change: Updated the release workflow now Packagist no longer allows re-created tags.
